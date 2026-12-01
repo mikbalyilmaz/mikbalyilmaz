@@ -9,11 +9,11 @@ Python, R, LaTeX
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=SPBfx4_WT-w">
-  <img src="https://img.youtube.com/vi/SPBfx4_WT-w/mqdefault.jpg" width="200" alt="Pink Floyd - Julia Dream (1968)">
+<a href="https://www.youtube.com/watch?v=WF2JnOnJxwQ">
+  <img src="https://img.youtube.com/vi/WF2JnOnJxwQ/mqdefault.jpg" width="200" alt="Schubert - Symphony No.9 - IV. Allegro vivace">
 </a>
 
-**2026-11-24**: [Pink Floyd - Julia Dream (1968)](https://www.youtube.com/watch?v=SPBfx4_WT-w) · ThinkFloyd61
+**2026-12-01**: [Schubert - Symphony No.9 - IV. Allegro vivace](https://www.youtube.com/watch?v=WF2JnOnJxwQ) · panharmonicon
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
