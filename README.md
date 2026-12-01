@@ -9,11 +9,11 @@ Python, R, LaTeX
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=WF2JnOnJxwQ">
-  <img src="https://img.youtube.com/vi/WF2JnOnJxwQ/mqdefault.jpg" width="200" alt="Schubert - Symphony No.9 - IV. Allegro vivace">
+<a href="https://www.youtube.com/watch?v=zG6ncFFJaqw">
+  <img src="https://img.youtube.com/vi/zG6ncFFJaqw/mqdefault.jpg" width="200" alt="Thurisaz - Years of silence">
 </a>
 
-**2026-12-01**: [Schubert - Symphony No.9 - IV. Allegro vivace](https://www.youtube.com/watch?v=WF2JnOnJxwQ) · panharmonicon
+**2026-12-02**: [Thurisaz - Years of silence](https://www.youtube.com/watch?v=zG6ncFFJaqw) · nMAsee
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
