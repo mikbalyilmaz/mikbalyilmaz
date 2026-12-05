@@ -9,11 +9,11 @@ Python, R, LaTeX
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=diHFEapOr_E">
-  <img src="https://img.youtube.com/vi/diHFEapOr_E/mqdefault.jpg" width="200" alt="Miles Davis - So What - The Robert Herridge Theater, New York - April 2, 1959">
+<a href="https://www.youtube.com/watch?v=O8873jk33D4">
+  <img src="https://img.youtube.com/vi/O8873jk33D4/mqdefault.jpg" width="200" alt="Sonny Boy Williamson • “Keep It To Yourself” • LIVE 1963">
 </a>
 
-**2026-12-03**: [Miles Davis - So What - The Robert Herridge Theater, New York - April 2, 1959](https://www.youtube.com/watch?v=diHFEapOr_E) · 999dsfa
+**2026-12-05**: [Sonny Boy Williamson • “Keep It To Yourself” • LIVE 1963](https://www.youtube.com/watch?v=O8873jk33D4) · ReelinInTheYears66
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
