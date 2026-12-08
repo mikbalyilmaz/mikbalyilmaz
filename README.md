@@ -9,11 +9,11 @@ Python, R, LaTeX
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=rIB5_g4WPio">
-  <img src="https://img.youtube.com/vi/rIB5_g4WPio/mqdefault.jpg" width="200" alt="Dondante">
+<a href="https://www.youtube.com/watch?v=rqpriUFsMQQ">
+  <img src="https://img.youtube.com/vi/rqpriUFsMQQ/mqdefault.jpg" width="200" alt="My Favorite Things">
 </a>
 
-**2026-12-07**: [Dondante](https://www.youtube.com/watch?v=rIB5_g4WPio) · My Morning Jacket - Topic
+**2026-12-08**: [My Favorite Things](https://www.youtube.com/watch?v=rqpriUFsMQQ) · John Coltrane - Topic
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
