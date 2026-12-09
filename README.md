@@ -9,11 +9,11 @@ Python, R, LaTeX
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=rqpriUFsMQQ">
-  <img src="https://img.youtube.com/vi/rqpriUFsMQQ/mqdefault.jpg" width="200" alt="My Favorite Things">
+<a href="https://www.youtube.com/watch?v=3y11EHQAGhU">
+  <img src="https://img.youtube.com/vi/3y11EHQAGhU/mqdefault.jpg" width="200" alt="Chet Baker - Born to Be Blue">
 </a>
 
-**2026-12-08**: [My Favorite Things](https://www.youtube.com/watch?v=rqpriUFsMQQ) · John Coltrane - Topic
+**2026-12-09**: [Chet Baker - Born to Be Blue](https://www.youtube.com/watch?v=3y11EHQAGhU) · pelodelperro
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
