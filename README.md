@@ -1,10 +1,8 @@
 # Muhammed İkbal Yılmaz
 
+BSc in Econometrics, Ankara Hacı Bayram Veli University. Applied econometrics, time series and machine learning.
+
 [Website](https://muhammedikbalyilmaz.com) · [CV (PDF)](Muhammed_Ikbal_Yilmaz_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/muhammed-ikbal-yilmaz-36622a276) · myucanlar@gmail.com
-
-### Tools
-
-Python, R, LaTeX
 
 ### Daily music log
 
