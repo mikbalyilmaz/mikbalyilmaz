@@ -7,11 +7,11 @@ BSc in Econometrics, Ankara Hacı Bayram Veli University. Applied econometrics, 
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=3y11EHQAGhU">
-  <img src="https://img.youtube.com/vi/3y11EHQAGhU/mqdefault.jpg" width="200" alt="Chet Baker - Born to Be Blue">
+<a href="https://www.youtube.com/watch?v=myRc-3oF1d0">
+  <img src="https://img.youtube.com/vi/myRc-3oF1d0/mqdefault.jpg" width="200" alt="Ella Fitzgerald and Duke Ellington &quot;It Don't Mean A Thing (If It Ain't Got That Swing)&quot;">
 </a>
 
-**2026-12-09**: [Chet Baker - Born to Be Blue](https://www.youtube.com/watch?v=3y11EHQAGhU) · pelodelperro
+**2026-12-10**: [Ella Fitzgerald and Duke Ellington "It Don't Mean A Thing (If It Ain't Got That Swing)"](https://www.youtube.com/watch?v=myRc-3oF1d0) · The Ed Sullivan Show
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
