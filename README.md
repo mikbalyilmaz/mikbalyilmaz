@@ -7,11 +7,11 @@ BSc in Econometrics, Ankara Hacı Bayram Veli University. Applied econometrics, 
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=myRc-3oF1d0">
-  <img src="https://img.youtube.com/vi/myRc-3oF1d0/mqdefault.jpg" width="200" alt="Ella Fitzgerald and Duke Ellington &quot;It Don't Mean A Thing (If It Ain't Got That Swing)&quot;">
+<a href="https://www.youtube.com/watch?v=p3NZn0mA_XI">
+  <img src="https://img.youtube.com/vi/p3NZn0mA_XI/mqdefault.jpg" width="200" alt="Look On Down From The Bridge">
 </a>
 
-**2026-12-10**: [Ella Fitzgerald and Duke Ellington "It Don't Mean A Thing (If It Ain't Got That Swing)"](https://www.youtube.com/watch?v=myRc-3oF1d0) · The Ed Sullivan Show
+**2026-12-12**: [Look On Down From The Bridge](https://www.youtube.com/watch?v=p3NZn0mA_XI) · Mazzy Star - Topic
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
