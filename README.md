@@ -7,11 +7,11 @@ BSc in Econometrics, Ankara Hacı Bayram Veli University. Applied econometrics, 
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=p3NZn0mA_XI">
-  <img src="https://img.youtube.com/vi/p3NZn0mA_XI/mqdefault.jpg" width="200" alt="Look On Down From The Bridge">
+<a href="https://www.youtube.com/watch?v=qziKtfY6L6k">
+  <img src="https://img.youtube.com/vi/qziKtfY6L6k/mqdefault.jpg" width="200" alt="Barış Manço : Kol Düğmeleri HD Klip">
 </a>
 
-**2026-12-12**: [Look On Down From The Bridge](https://www.youtube.com/watch?v=p3NZn0mA_XI) · Mazzy Star - Topic
+**2026-12-14**: [Barış Manço : Kol Düğmeleri HD Klip](https://www.youtube.com/watch?v=qziKtfY6L6k) · MancoTv
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
