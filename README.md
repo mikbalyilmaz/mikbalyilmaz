@@ -7,11 +7,11 @@ BSc in Econometrics, Ankara Hacı Bayram Veli University. Applied econometrics, 
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=qziKtfY6L6k">
-  <img src="https://img.youtube.com/vi/qziKtfY6L6k/mqdefault.jpg" width="200" alt="Barış Manço : Kol Düğmeleri HD Klip">
+<a href="https://www.youtube.com/watch?v=YH3o6GxlzMw">
+  <img src="https://img.youtube.com/vi/YH3o6GxlzMw/mqdefault.jpg" width="200" alt="Zülfü Livaneli - Kan Çiçekleri">
 </a>
 
-**2026-12-14**: [Barış Manço : Kol Düğmeleri HD Klip](https://www.youtube.com/watch?v=qziKtfY6L6k) · MancoTv
+**2026-12-16**: [Zülfü Livaneli - Kan Çiçekleri](https://www.youtube.com/watch?v=YH3o6GxlzMw) · Ömer Zülfü Livaneli
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
