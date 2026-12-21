@@ -7,11 +7,11 @@ BSc in Econometrics, Ankara Hacı Bayram Veli University. Applied econometrics, 
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=YH3o6GxlzMw">
-  <img src="https://img.youtube.com/vi/YH3o6GxlzMw/mqdefault.jpg" width="200" alt="Zülfü Livaneli - Kan Çiçekleri">
+<a href="https://www.youtube.com/watch?v=rrVDATvUitA">
+  <img src="https://img.youtube.com/vi/rrVDATvUitA/mqdefault.jpg" width="200" alt="Air - Johann Sebastian Bach">
 </a>
 
-**2026-12-16**: [Zülfü Livaneli - Kan Çiçekleri](https://www.youtube.com/watch?v=YH3o6GxlzMw) · Ömer Zülfü Livaneli
+**2026-12-21**: [Air - Johann Sebastian Bach](https://www.youtube.com/watch?v=rrVDATvUitA) · NEBELWARNER
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
