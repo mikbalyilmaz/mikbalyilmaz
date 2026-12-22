@@ -7,11 +7,11 @@ BSc in Econometrics, Ankara Hacı Bayram Veli University. Applied econometrics, 
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=MtHwRcn8J2c">
-  <img src="https://img.youtube.com/vi/MtHwRcn8J2c/mqdefault.jpg" width="200" alt="Bob Dylan - Like a Rolling Stone (Live at the Newport Folk Festival, 1965)">
+<a href="https://www.youtube.com/watch?v=qWfaSle5sIs">
+  <img src="https://img.youtube.com/vi/qWfaSle5sIs/mqdefault.jpg" width="200" alt="Bob Dylan - When I Paint My Masterpiece (Demo - Official Audio)">
 </a>
 
-**2026-12-21**: [Bob Dylan - Like a Rolling Stone (Live at the Newport Folk Festival, 1965)](https://www.youtube.com/watch?v=MtHwRcn8J2c) · BobDylanVEVO
+**2026-12-22**: [Bob Dylan - When I Paint My Masterpiece (Demo - Official Audio)](https://www.youtube.com/watch?v=qWfaSle5sIs) · BobDylanVEVO
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
