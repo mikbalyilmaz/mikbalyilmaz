@@ -7,11 +7,11 @@ BSc in Econometrics, Ankara Hacı Bayram Veli University. Applied econometrics, 
 ### Daily music log
 
 <!-- MUSICLOG:START -->
-<a href="https://www.youtube.com/watch?v=U3HXJqFDLjY">
-  <img src="https://img.youtube.com/vi/U3HXJqFDLjY/mqdefault.jpg" width="200" alt="Küsüb getdi">
+<a href="https://www.youtube.com/watch?v=ITYVXUvMtHI">
+  <img src="https://img.youtube.com/vi/ITYVXUvMtHI/mqdefault.jpg" width="200" alt="Françoise Hardy - Le Temps de l'Amour">
 </a>
 
-**2026-12-23**: [Küsüb getdi](https://www.youtube.com/watch?v=U3HXJqFDLjY) · Gülağa Məmmədov - Topic
+**2026-12-24**: [Françoise Hardy - Le Temps de l'Amour](https://www.youtube.com/watch?v=ITYVXUvMtHI) · MsTifultova
 <!-- MUSICLOG:END -->
 
 The full log since January 2026: [daily-musiclog](https://github.com/mikbalyilmaz/daily-musiclog).
